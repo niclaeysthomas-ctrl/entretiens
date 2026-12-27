@@ -155,6 +155,8 @@
   .nivd{color:var(--muted);font-size:14.5px;font-style:italic;margin-top:-6px}
 
   /* ── accordéon (masterclass et cas) ── */
+  .deb{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:15px}
+  .deb input{flex:1;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;padding:6px 10px}
   .tout{display:flex;align-items:center;gap:10px}
   .tout button{font-family:var(--mono);font-size:11px;letter-spacing:.06em;padding:6px 11px;border-radius:3px;
     border:1px solid var(--line);background:var(--card);color:var(--muted);cursor:pointer;text-transform:uppercase}
@@ -289,7 +291,7 @@ const MOI = {
   autres:[
     "<b>Échecs</b> — environ 2150 Elo, vainqueur de tournois, vice-président du club, vainqueur de la coupe Saint-Jean 2024. Ce n'est pas un loisir à citer en fin d'entretien : à ce niveau, c'est une preuve de calcul, de patience et de gestion du temps sous pression. En face d'un investisseur, c'est un atout plus parlant qu'un adjectif sur un CV.",
     "<b>Kryptosphere</b> — analyse des implications politiques, réglementaires et macroéconomiques des stablecoins, et co-organisation de conférences blockchain à plus de 100 participants. À sortir si la conversation glisse sur la régulation, les paiements ou l'innovation financière.",
-    "<b>Prépa Saint-Jean Douai, meilleure note de sa classe</b> en maths approfondies et économie. À se rappeler quand le doute sur la légitimité revient — il revient toujours avant un second tour.",
+    "<b>Prépa Saint-Jean Douai, meilleure note de sa classe</b> en maths approfondies et économie.",
     "<b>Boxe, guitare en autodidacte, piano, batterie, jardinage.</b> Apprend l'arabe et l'espagnol. Écrit un livre de vulgarisation sur l'évolution.",
     "<b>Philosophie</b> — philosophie de la religion, éthique, débat argumenté. Utile si on te demande ce que tu lis : une réponse précise vaut mieux qu'une réponse consensuelle.",
     "<b>Langues</b> — français natif, anglais courant (IELTS Academic obtenu le 24 octobre 2026, bande 7,5, niveau C1), espagnol conversationnel. <b>Outils</b> — Excel, Word, PowerPoint avancés."
@@ -329,11 +331,11 @@ const DATA = [
     date:"2026-11-18", heure:"17:00", fin:"18:00",
     format:"Second tour, en présentiel — une heure", lieu:"9 rue de Téhéran, Paris 8",
     gens:[
-      ["Charles-Edouard Potel","Ton contact dans la maison","Il t'a vu le 9 novembre, brièvement, et c'est lui qui a proposé ce second rendez-vous dans leurs bureaux. Son adresse est cepotel@alturgestion.com : la société de gestion, pas le véhicule d'investissement."],
+      ["Charles-Edouard Potel","Ton contact dans la maison","Il t'a reçu au premier tour. Il travaille pour Altur Gestion, la société de gestion, à ne pas confondre avec le véhicule d'investissement."],
       ["François Lombard","Président et fondateur","ESSEC, MBA Wharton, PhD Penn. IFC (Banque mondiale) en 1977, puis CCF, CDC Participations, Épargne Partenaires en 1989, Turenne Capital en 1999, Altur en 2006."]
     ],
     resume:"Société d'investissement créée en 2006, sortie de la cote en 2024, devenue le [[fo|single family office]] de la famille Lombard. [[small-cap|Small cap]] patrimonial et familial.",
-    cle:"Potel l'écrit noir sur blanc : « à l'issue de notre courte rencontre de ce lundi, nous souhaiterions en apprendre plus sur toi ». Le 9 novembre était un filtre ; celui-ci décide. Et François Lombard est en copie du message.",
+    cle:"Le premier tour était un filtre ; le second décide. Attends-toi à des questions sur toi autant que sur la technique.",
     figs:[["1–5 M€","ticket par investissement direct"],["2–20 M€","de CA des sociétés visées"],["50+","participations depuis 2006"],["9","secteurs de prédilection"]],
     boite:[
       "<b>Ce que c'est :</b> une société d'investissement en [[small-cap|capital-développement]], c'est-à-dire qu'elle prend des participations dans des entreprises non cotées déjà rentables, pour financer leur croissance ou organiser leur transmission. Elle n'est pas un fonds classique mais un [[fo|single family office]] : l'argent est d'abord celui de la famille Lombard.",
@@ -819,7 +821,7 @@ const DATA = [
     date:"2026-11-18", heure:"10:00", fin:"11:00",
     format:"Second tour, en présentiel — une heure", lieu:"10 boulevard de Grenelle, Paris 15. Emmanuel Cartier vient te chercher à l'accueil.",
     gens:[
-      ["Emmanuel Cartier","Dirigeant de Vantiva Technologies, l'entité française","Tu l'as déjà vu le 12 novembre en visio. Il te reçoit maintenant dans ses locaux, pendant une heure : c'est un signal favorable. Ce n'est pas un recruteur : c'est un financier de plus de 25 ans de métier. Diplômé de Rouen Business School, ancien contrôleur de gestion, avec une expatriation en Malaisie chez Alcatel. Il dirige l'entité française depuis juillet 2026. Ce qu'en disent ses anciens collègues est l'information la plus utile : <b>il s'intéresse réellement au métier qu'il contrôle</b>, pas seulement aux chiffres. C'est le comportement à refléter."]
+      ["Emmanuel Cartier","Dirigeant de Vantiva Technologies, l'entité française","Tu l'as déjà vu le 12 novembre en visio. Il te reçoit maintenant dans ses locaux, pendant une heure : c'est un signal favorable. Ce n'est pas un recruteur : c'est un financier de plus de 25 ans de métier. Diplômé de Rouen Business School, ancien contrôleur de gestion, avec une expatriation en Malaisie chez Alcatel. Il dirige l'entité française depuis juillet 2026. Montre que tu t'intéresses au métier, pas seulement aux chiffres."]
     ],
     resume:"Ex-Technicolor, cotée à Paris. Équipementier mondial du [[cpe|CPE]] — box internet, passerelles, répéteurs [[docsis|Wi-Fi]], décodeurs — vendu aux opérateurs télécoms et de télévision payante par [[rfq|appels d'offres]]. Recentrée sur ce seul métier depuis 2025.",
     cle:"C'est un <b>second tour</b>, en face à face, une heure au lieu de trente minutes : on ne te fait plus passer un filtre, on t'évalue. Et depuis le premier entretien, la pénurie de mémoire s'est aggravée — c'est le sujet le plus actuel que tu puisses amener toi-même.",
@@ -1188,7 +1190,7 @@ const GLOSSAIRE = {
     <p>Personne n'a fondé CENORBANK. C'est un <b>nom collectif inventé en mars 2026</b> et posé par-dessus des sociétés qui existaient déjà.</p>
     <p>Depuis 2014, la Caisse d'Épargne Hauts-de-France achète et crée des sociétés hors de France : le corporate belge en 2014, les Pays-Bas en 2024, [[banque-privee|Nagelmackers]] en mars 2025, Van Lys Bank — plus, en France, l'immobilier, le logement social et le private equity. Chacune avec son nom et son pays. Au bout de douze ans, cet ensemble n'avait pas de nom.</p>
     <p>Et il avait un problème : « Caisse d'Épargne Hauts-de-France » est inutilisable à l'étranger. Pour un dirigeant belge ou néerlandais, cela ne veut rien dire, et cela sonne comme une petite banque locale — l'inverse de ce qu'on veut projeter quand on vient de racheter une banque privée fondée en 1747. D'où le nom fabriqué : <b>CE</b> pour Caisse d'Épargne, <b>NOR</b> pour le Nord et l'Europe du Nord, <b>BANK</b> parce que c'est le même mot partout.</p>
-    <p><b>La caisse régionale n'a pas changé de nom.</b> Elle s'appelle toujours Caisse d'Épargne Hauts-de-France sur la devanture des 283 agences. CENORBANK est une <b>marque institutionnelle</b> : investisseurs, clients entreprises, contreparties étrangères, recrutement. C'est pour ça que l'objet du mail de Mathilde Godefroy dit « CENORBANK » alors que son adresse est @hdf.caisse-epargne.fr.</p>
+    <p><b>La caisse régionale n'a pas changé de nom.</b> Elle s'appelle toujours Caisse d'Épargne Hauts-de-France sur la devanture des 283 agences. CENORBANK est une <b>marque institutionnelle</b> : investisseurs, clients entreprises, contreparties étrangères, recrutement.</p>
     <p>Qui possède quoi : les [[part-sociale|sociétaires]] possèdent la Caisse d'Épargne Hauts-de-France, et c'est elle qui possède tout le reste.</p>
     <p><b>Le piège :</b> ne dis pas « CENORBANK a racheté Nagelmackers ». C'est la Caisse d'Épargne Hauts-de-France qui l'a fait, en mars 2025 — un an avant que la marque existe.</p>`},
   "part-sociale":{t:"Part sociale et action : la vraie différence", d:`
@@ -1500,16 +1502,16 @@ addEventListener("keydown", e => { if(e.key === "Escape") fermerTerme(); });
 const SKEY = "entretiens:v1";
 let S = load();
 function load(){
-  const d = {quiz:{}, lang:"fr", vu:{}};
+  const d = {quiz:{}, lang:"fr", vu:{}, issue:{}, debut:""};
   try{ const o = JSON.parse(localStorage.getItem(SKEY)) || d;
-    if(!o.quiz) o.quiz = {}; if(!o.vu) o.vu = {}; return o;
+    if(!o.quiz) o.quiz = {}; if(!o.vu) o.vu = {}; if(!o.issue) o.issue = {}; return o;
   }catch(e){ return d; } }
 function save(){ try{ localStorage.setItem(SKEY, JSON.stringify(S)); }catch(e){} }
 
 let vue = "accueil", ouvert = null, onglet = "rdv";
 /* Niveau courant du filtre : 0 = tous. Il est volontairement commun aux cas et
    au quiz technique — on le pose une fois, il vaut pour les deux. */
-let niv = 0, casOuv = null, secOuv = {};
+let niv = 0, casOuv = null, secOuv = {}, archOuv = false;
 const NIVEAUX = [
   ["Socle", "On applique une formule, sans piège."],
   ["Sensibilité", "On fait varier un seul paramètre et on mesure l'écart."],
@@ -1519,8 +1521,11 @@ const NIVEAUX = [
 ];
 function majNiv(n){ niv = (niv === n ? 0 : n); casOuv = null; render(); }
 function basc(k){ secOuv[k] = !secOuv[k]; render(); }
-function toutSec(champ, n, v){ for(let i = 0; i < n; i++) secOuv[champ + "|" + i] = v; render(); }
-function ouvrirCas(k){ casOuv = (casOuv === k ? null : k); render(); }
+function toutSec(champ, n, v){ for(let i = 0; i < n; i++) secOuv[ouvert.id + "|" + champ + "|" + i] = v; render(); }
+function ouvrirCas(k){ casOuv = (casOuv === k ? null : k); render();
+  /* Le cas précédent se referme au-dessus : sans ça, celui qu'on ouvre sort de l'écran. */
+  const el = document.querySelector(".cs.on");
+  if(el && el.getBoundingClientRect().top < 0) el.scrollIntoView(); }
 function voirEtape(k){ S.vu[k] = 1; save(); render(); }
 function razCas(id){ Object.keys(S.vu).forEach(k => { if(k.indexOf(id + "|") === 0) delete S.vu[k]; });
   casOuv = null; save(); render(); }
@@ -1549,12 +1554,29 @@ function compte(iv){
 const tri = () => DATA.slice().sort((a,b)=>(a.date+a.heure).localeCompare(b.date+b.heure));
 const esc = t => String(t).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
 
+/* ── issue des entretiens ───────────────────────────────────────────
+   Le dépôt est public : l'issue se saisit dans l'app et reste sur l'appareil,
+   elle ne s'écrit jamais dans DATA. */
+const ISSUES = {retenu:"Retenu", refuse:"Refusé", sans:"Sans suite"};
+function majIssue(id, v){ if(S.issue[id] === v) delete S.issue[id]; else S.issue[id] = v; save(); render(); }
+function issueBloc(iv){
+  if(!passe(iv)) return "";
+  const v = S.issue[iv.id];
+  return `<h3>L'issue</h3><div class="nivs">${Object.keys(ISSUES).map(k =>
+      `<button class="nv${v === k ? " on" : ""}" aria-pressed="${v === k}" onclick="majIssue('${iv.id}','${k}')">${ISSUES[k]}</button>`).join("")}</div>
+    <p class="nivd">${v ? "Entretien archivé. Retouche le bouton pour annuler." : "Une fois l'issue choisie, l'entretien passe dans les archives."} Reste sur cet appareil.</p>`;
+}
+function basculerArchives(){ archOuv = !archOuv; render(); }
+function majDebut(v){ S.debut = v.trim(); save(); render(); }
+
 /* ── rendu ──────────────────────────────────────────────────────── */
-function render(){
+/* On ne remonte en haut que pour changer d'écran ou d'onglet : répondre à une
+   question ou déplier une section doit laisser la page où elle est. */
+function render(haut){
   const app = document.getElementById("app");
   app.innerHTML = vue === "accueil" ? accueil() : vue === "profil" ? profil() : fiche();
   document.getElementById("tabbar").innerHTML = barre();
-  window.scrollTo(0, 0);
+  if(haut) window.scrollTo(0, 0);
 }
 
 function barre(){
@@ -1563,35 +1585,42 @@ function barre(){
 }
 
 function accueil(){
-  const L = tri();
+  const L = tri(), avenir = L.filter(x => !passe(x));
+  const attente = L.filter(x => passe(x) && !S.issue[x.id]).reverse();
+  const arch = L.filter(x => passe(x) && S.issue[x.id]).reverse();
   return `<header class="top">
       <div class="grow">
-        <p class="eyebrow">Recherche de stage · ${L.filter(x=>!passe(x)).length} à venir</p>
+        <p class="eyebrow">Recherche de stage · ${avenir.length} à venir</p>
         <h1>Les entretiens</h1>
       </div>
       <button class="tgl" onclick="theme()" aria-label="Changer de thème">◐</button>
     </header>
-    <div class="list">${L.map(carte).join("")}</div>
+    ${avenir.length ? `<div class="list">${avenir.map(carte).join("")}</div>` : `<p style="color:var(--muted)">Aucun entretien à venir.</p>`}
+    ${attente.length ? `<h2>Issue à renseigner</h2><div class="list">${attente.map(carte).join("")}</div>` : ""}
+    ${arch.length ? `<h2>Archives</h2>
+      <div class="tout"><button aria-expanded="${archOuv}" onclick="basculerArchives()">${archOuv ? "Replier" : "Afficher"}</button>
+        <span>${arch.length} entretien${arch.length > 1 ? "s" : ""}</span></div>
+      ${archOuv ? `<div class="list">${arch.map(carte).join("")}</div>` : ""}` : ""}
     <footer>Fiches, questions et quiz préparés à partir des échanges par mail et de sources publiques.
       Les données restent sur cet appareil.</footer>`;
 }
 
 function carte(iv){
-  const cd = compte(iv), fini = passe(iv), q = S.quiz[iv.id];
+  const cd = compte(iv), fini = passe(iv), q = S.quiz[iv.id], is = fini && S.issue[iv.id];
   return `<button class="ivcard ${fini?"done":""}" style="--c:${iv.couleur}" onclick="ouvrir('${iv.id}')">
     <div class="when">${quand(iv)} · ${iv.heure}</div>
     <div class="name">${esc(iv.nom)}</div>
     <div class="role">${esc(iv.poste)}</div>
     <div class="meta">
-      ${fini ? `<span class="chip">passé</span>` : cd ? `<span class="chip cd">${cd}</span>` : ""}
+      ${is ? `<span class="chip${is === "retenu" ? " ok" : ""}">${ISSUES[is]}</span>` : fini ? `<span class="chip">passé</span>` : cd ? `<span class="chip cd">${cd}</span>` : ""}
       <span class="chip">${/présentiel/i.test(iv.format) ? "présentiel" : "visio"}</span>
       ${q ? `<span class="chip ok">quiz ${q.bon}/${q.total}</span>` : `<span class="chip">quiz à faire</span>`}
     </div></button>`;
 }
 
-function ouvrir(id){ ouvert = DATA.find(x=>x.id===id); vue = "fiche"; onglet = "rdv"; render(); }
-function aller(v){ vue = v; render(); }
-function onglets(o){ onglet = o; render(); }
+function ouvrir(id){ ouvert = DATA.find(x=>x.id===id); vue = "fiche"; onglet = "rdv"; render(true); }
+function aller(v){ vue = v; render(true); }
+function onglets(o){ onglet = o; render(true); }
 function theme(){
   const r = document.documentElement;
   const sombre = r.getAttribute("data-theme") === "dark" ||
@@ -1625,6 +1654,7 @@ function panneau(iv){
           <dt>Format</dt><dd><b>${esc(iv.format)}</b><small>${esc(iv.lieu)}</small></dd>
           <dt>Poste</dt><dd>${esc(iv.poste)}</dd>
         </dl></div>
+      ${issueBloc(iv)}
       <p>${gl(iv.resume)}</p>
       ${iv.cle?`<div class="key"><span class="lab">À retenir avant tout</span>${gl(iv.cle)}</div>`:""}
       <h3>Qui tu as en face</h3>
@@ -1655,11 +1685,12 @@ function panneau(iv){
 
 function pitch(iv){
   const l = S.lang || "fr";
+  const debut = S.debut ? esc(S.debut) : `<span class='fill'>${l === "fr" ? "[ta date de début]" : "[your start date]"}</span>`;
   const beats = SOCLE[l].concat([
     {t: l==="fr" ? "Trajectoire" : "Trajectory", s:"1:10", p: iv.traj[l] || iv.traj.fr},
     {t: l==="fr" ? "Demande" : "Ask", s:"1:50", p: l==="fr"
-      ? ["« Je cherche un stage à partir de <span class='fill'>[ta date de début]</span>, et ce que je viens y apprendre, c'est l'exécution. Voilà pour l'essentiel — je suis à votre disposition pour entrer dans le détail. »"]
-      : ["“I'm looking for an internship starting <span class='fill'>[your start date]</span>, and what I want to learn is execution. That's the short version; happy to go deeper wherever it's useful.”"]}
+      ? [`« Je cherche un stage à partir de ${debut}, et ce que je viens y apprendre, c'est l'exécution. Voilà pour l'essentiel — je suis à votre disposition pour entrer dans le détail. »`]
+      : [`“I'm looking for an internship starting ${debut}, and what I want to learn is execution. That's the short version; happy to go deeper wherever it's useful.”`]}
   ]);
   return `<div class="key"><span class="lab">La structure</span>
       <b>Ancrage → Preuve → Trajectoire → Demande.</b> D'où je viens · ce que j'ai déjà fait · pourquoi vous précisément · ce que je viens chercher.</div>
@@ -1667,6 +1698,7 @@ function pitch(iv){
       <button aria-pressed="${l==='fr'}" onclick="majLangue('fr')">FRANÇAIS</button>
       <button aria-pressed="${l==='en'}" onclick="majLangue('en')">ENGLISH</button>
     </div>
+    <label class="deb">Date de début <input value="${esc(S.debut || "").replace(/"/g, "&quot;")}" placeholder="septembre 2027" onchange="majDebut(this.value)"></label>
     <div class="box">${beats.map(b=>`<div class="beat"><div class="mk"><b>${b.t}</b><span>${b.s}</span></div>
       <div>${b.p.map(x=>`<p>${gl(x)}</p>`).join("")}</div></div>`).join("")}</div>
     <p style="color:var(--muted);font-size:15px"><i>Répète-la à voix haute deux fois. Lue dans la tête, elle ne tient pas en bouche.</i></p>`;
@@ -1690,12 +1722,12 @@ function filtreNiv(ens){
    Une masterclass de treize sections est illisible sur un téléphone si tout est
    déplié. Le sommaire d'abord, le texte à la demande, rien n'est supprimé. */
 function sections(iv, champ, champQuiz, intro, titreQuiz, sousQuiz){
-  const B = iv[champ], tous = B.every((_, i) => secOuv[champ + "|" + i]);
+  const B = iv[champ], tous = B.every((_, i) => secOuv[iv.id + "|" + champ + "|" + i]);
   return `<p>${intro}</p>
     <div class="tout"><button onclick="toutSec('${champ}',${B.length},${tous ? "false" : "true"})">${tous ? "Tout replier" : "Tout déplier"}</button>
       <span>${B.length} sections</span></div>
     <div class="acc">${B.map((b, i) => {
-      const k = champ + "|" + i, o = !!secOuv[k];
+      const k = iv.id + "|" + champ + "|" + i, o = !!secOuv[k];
       return `<div class="ac${o ? " on" : ""}"><button class="ach" onclick="basc('${k}')">
           <span class="n">${String(i+1).padStart(2,"0")}</span><b>${esc(b[0])}</b><span class="ar">${o ? "−" : "+"}</span></button>
         ${o ? `<div class="acb">${b[1].map(p => `<p>${gl(p)}</p>`).join("")}</div>` : ""}</div>`;
@@ -1806,11 +1838,11 @@ function profil(){
     <h2>Répondre aux questions sur toi</h2>
     <div class="box"><ul>
       <li><b>« Parlez-moi de vous. »</b> Quatre temps, dans cet ordre : d'où je viens, ce que j'ai déjà fait, pourquoi vous, ce que je cherche. L'ordre fait tout le travail — la plupart des candidats déroulent leur CV et finissent par « et donc voilà ». L'onglet Présentation de chaque fiche contient la version adaptée à l'entreprise.</li>
-      <li><b>« Quelle est votre plus grande faiblesse ? »</b> Ne donne pas une qualité déguisée. Prends un vrai défaut avec le correctif déjà en place. Le tien est documenté : tu procrastines et tu te lèves tard — d'où les outils que tu as construits pour te piloter. Un défaut assumé avec un mécanisme en face est plus crédible que « je suis perfectionniste ».</li>
+      <li><b>« Quelle est votre plus grande faiblesse ? »</b> Ne donne pas une qualité déguisée. Prends un vrai défaut avec le correctif déjà en place. Prépare le tien à l'avance, avec un exemple précis. Un défaut assumé avec un mécanisme en face est plus crédible que « je suis perfectionniste ».</li>
       <li><b>« Qu'est-ce qui vous distingue ? »</b> Trois choses que peu de candidats peuvent dire ensemble : un été en <b>audit interne</b> sur le Fonds d'épargne, une <b>double spécialisation</b> Corporate Finance et Consulting & Strategy, et une trentaine d'<b>applications construites seul</b> pour organiser ton travail. Cette dernière prouve que tu automatises au lieu de subir — un argument direct en contrôle de gestion comme en analyse.</li>
       <li><b>« Pourquoi ce stage, et pas un autre ? »</b> Jamais de réponse interchangeable. Chaque fiche contient la version spécifique dans l'onglet Présentation.</li>
       <li><b>« Où vous voyez-vous dans cinq ans ? »</b> Sois honnête sur la direction sans prétendre au plan de carrière : la finance d'entreprise ou l'investissement, et l'envie de voir une décision suivie dans la durée plutôt que livrée puis abandonnée.</li>
-      <li><b>Si on t'interroge sur un refus récent</b> — la Caisse d'Épargne Hauts-de-France a mis fin au process le 16 novembre. Si la question vient, dis-le simplement et sans justification. Un process qui s'arrête n'est pas un échec à expliquer ; vouloir l'expliquer donne l'impression inverse.</li>
+      <li><b>Si on t'interroge sur un refus récent.</b> Dis-le simplement et sans justification. Un process qui s'arrête n'est pas un échec à expliquer ; vouloir l'expliquer donne l'impression inverse.</li>
       <li><b>Le réflexe qui compte le plus, en second tour :</b> dire « je ne sais pas » quand c'est le cas. Devant un financier, une approximation assurée coûte beaucoup plus cher qu'une lacune reconnue.</li>
     </ul></div>
 

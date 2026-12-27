@@ -1,5 +1,5 @@
 // LES ENTRETIENS — service worker : network-first, repli cache (lisible hors ligne, dans le train)
-const CACHE = "entretiens-v4-cas";
+const CACHE = "entretiens-v5-issues";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", e => {
